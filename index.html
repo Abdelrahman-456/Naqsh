@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<!-- منع الفهرسة في محركات البحث أثناء التجربة. احذف السطر التالي عند النشر للعامة -->
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>نقش: مساحة فريق التصميم لجمع الإلهام</title>
+<meta name="description" content="نقش تطبيق ماك للمصممين: لوحة بلا حدود للصور والألوان والأفكار، تعمل مع فريقك على الواي فاي أو عبر الإنترنت، وعملك محفوظ على جهازك ومشفّر.">
+<meta property="og:title" content="نقش">
+<meta property="og:description" content="لوحة إلهام بلا حدود لفريق التصميم. حمّله مجانًا لماك.">
+<meta property="og:image" content="icon.png">
+<link rel="icon" href="icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root { --bg: #141414; --bg2: #1b1b1b; --card: #1f1f1f; --line: rgba(255,255,255,.09); --ink: #f4f2ee; --dim: #a8a6a2; --yel: #ffd21f; --yel2: #f7c600; --light: #ecebe8; --r: 24px; }
+* { box-sizing: border-box; margin: 0; }
+html { scroll-behavior: smooth; }
+body { background: var(--bg); color: var(--ink); font-family: "IBM Plex Sans Arabic", -apple-system, "SF Arabic", "Segoe UI", Tahoma, sans-serif; line-height: 1.8; -webkit-font-smoothing: antialiased; }
+a { color: inherit; text-decoration: none; }
+.wrap { width: min(1120px, 100% - 40px); margin-inline: auto; }
+/* الشريط العلوي */
+.nav { position: sticky; top: 0; z-index: 20; backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); background: rgba(20,20,20,.78); border-bottom: 1px solid var(--line); }
+.nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 68px; gap: 20px; }
+.brand { display: flex; align-items: center; gap: 12px; font-weight: 700; font-size: 22px; } .brand img { width: 38px; height: 38px; border-radius: 11px; }
+.links { display: flex; gap: 6px; align-items: center; } .links a { padding: 8px 16px; border-radius: 99px; color: var(--dim); font-weight: 500; transition: .2s; } .links a:hover { color: var(--ink); background: rgba(255,255,255,.07); }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; height: 52px; padding: 0 28px; border-radius: 99px; font-weight: 700; font-size: 17px; transition: transform .2s, box-shadow .2s, background .2s; cursor: pointer; border: 0; font-family: inherit; }
+.btn.y { background: var(--yel); color: #141414; box-shadow: 0 10px 30px -10px rgba(255,210,31,.55); } .btn.y:hover { transform: translateY(-2px); background: var(--yel2); box-shadow: 0 14px 36px -10px rgba(255,210,31,.7); }
+.btn.s { background: rgba(255,255,255,.08); color: var(--ink); box-shadow: inset 0 0 0 1px var(--line); } .btn.s:hover { background: rgba(255,255,255,.14); }
+.btn.sm { height: 42px; padding: 0 20px; font-size: 15px; }
+.btn svg { width: 22px; height: 22px; }
+/* الواجهة الأولى */
+.hero { padding: 84px 0 40px; text-align: center; position: relative; overflow: hidden; }
+.hero::before { content: ""; position: absolute; inset: -20% -10% auto; height: 80%; background: radial-gradient(50% 60% at 50% 0%, rgba(255,210,31,.18), transparent 70%); pointer-events: none; }
+.pill { display: inline-flex; align-items: center; gap: 8px; padding: 6px 16px; border-radius: 99px; background: rgba(255,210,31,.12); color: var(--yel); font-weight: 600; font-size: 14px; box-shadow: inset 0 0 0 1px rgba(255,210,31,.25); }
+.hero h1 { font-size: clamp(38px, 6.4vw, 72px); line-height: 1.25; font-weight: 700; margin: 22px auto 18px; max-width: 14ch; letter-spacing: -.01em; } .hero h1 em { font-style: normal; color: var(--yel); }
+.hero p.lead { font-size: clamp(17px, 2vw, 21px); color: var(--dim); max-width: 38em; margin: 0 auto 34px; }
+.cta { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+.meta { margin-top: 18px; color: var(--dim); font-size: 14.5px; display: flex; gap: 10px 22px; justify-content: center; flex-wrap: wrap; } .meta span::before { content: "•"; color: var(--yel); margin-inline-end: 8px; }
+/* لوحة تجريبية */
+.stage { margin: 56px auto 0; width: min(980px, 100%); aspect-ratio: 16 / 9.4; border-radius: 30px; background: #181818; box-shadow: 0 50px 100px -40px rgba(0,0,0,.9), 0 0 0 1px var(--line); position: relative; overflow: hidden; direction: ltr; text-align: start; }
+.stage::before { content: ""; position: absolute; inset: 0; background: radial-gradient(circle, rgba(255,255,255,.13) 1.2px, transparent 1.6px) 0 0 / 28px 28px; }
+.bar { position: absolute; top: 18px; inset-inline: 18px; height: 46px; display: flex; align-items: center; justify-content: space-between; padding: 0 14px; border-radius: 99px; background: rgba(36,36,36,.9); box-shadow: 0 0 0 1px var(--line); font-size: 13px; color: var(--dim); direction: rtl; }
+.bar b { color: var(--ink); } .bar i { display: block; width: 78px; height: 30px; border-radius: 99px; background: var(--yel); }
+.dock { position: absolute; bottom: 18px; left: 50%; transform: translateX(-50%); display: flex; gap: 10px; padding: 10px 16px; border-radius: 22px; background: rgba(36,36,36,.92); box-shadow: 0 0 0 1px var(--line); }
+.dock i { width: 34px; height: 34px; border-radius: 11px; background: rgba(255,255,255,.07); } .dock i:first-child { background: var(--yel); }
+.n { position: absolute; border-radius: 4px 4px 22px 4px; padding: 16px 18px; color: #2a2400; font-weight: 600; font-size: clamp(11px, 1.7vw, 17px); direction: rtl; box-shadow: 0 18px 30px -16px rgba(0,0,0,.8); line-height: 1.5; }
+.n1 { background: #f7d774; width: 21%; aspect-ratio: 1; left: 9%; top: 24%; transform: rotate(-3deg); } .n2 { background: #f3a98f; width: 17%; aspect-ratio: 1; left: 33%; top: 52%; transform: rotate(2.5deg); } .n3 { background: #a9d4f2; color: #0f2c40; width: 18%; aspect-ratio: 1; right: 9%; top: 22%; transform: rotate(3deg); }
+.pal { position: absolute; left: 31%; top: 21%; width: 34%; height: 21%; border-radius: 16px; display: flex; overflow: hidden; box-shadow: 0 18px 30px -16px rgba(0,0,0,.8); } .pal i { flex: 1; } 
+.img1 { position: absolute; right: 13%; bottom: 22%; width: 26%; aspect-ratio: 4 / 3; border-radius: 16px; background: linear-gradient(135deg, #2f7fb8, #7178c5 55%, #ffd21f); box-shadow: 0 18px 30px -16px rgba(0,0,0,.8); }
+.line { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; } 
+.live { position: absolute; display: flex; align-items: center; gap: 6px; padding: 5px 12px 5px 8px; border-radius: 99px; background: #6fcf97; color: #0e2a1a; font-weight: 700; font-size: 12px; direction: rtl; } .live::before { content: "↖"; font-size: 14px; }
+.live.a { right: 27%; top: 42%; background: #ffd21f; color: #2a2400; }
+/* الأقسام */
+section { padding: 96px 0 0; } .eyebrow { color: var(--yel); font-weight: 600; font-size: 15px; margin-bottom: 10px; } h2 { font-size: clamp(28px, 4vw, 44px); line-height: 1.35; font-weight: 700; margin-bottom: 14px; } .sub { color: var(--dim); font-size: 18px; max-width: 36em; }
+.head { margin-bottom: 44px; }
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.card { background: var(--card); border-radius: var(--r); padding: 28px; box-shadow: inset 0 0 0 1px var(--line); transition: transform .25s, box-shadow .25s; } .card:hover { transform: translateY(-4px); box-shadow: inset 0 0 0 1px rgba(255,210,31,.4); }
+.ic { width: 52px; height: 52px; border-radius: 16px; background: var(--yel); color: #141414; display: grid; place-items: center; margin-bottom: 18px; } .ic svg { width: 26px; height: 26px; }
+.card h3 { font-size: 20px; margin-bottom: 8px; } .card p { color: var(--dim); font-size: 16px; }
+.band { background: var(--light); color: #141414; border-radius: 36px; padding: 56px; display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; }
+.band h2 { margin-bottom: 12px; } .band p { color: #4a4844; font-size: 18px; }
+.checks { list-style: none; padding: 0; display: grid; gap: 14px; } .checks li { display: flex; gap: 14px; align-items: flex-start; background: #fff; border-radius: 18px; padding: 16px 18px; font-weight: 500; } .checks li::before { content: "✓"; flex: none; width: 28px; height: 28px; display: grid; place-items: center; border-radius: 50%; background: #141414; color: var(--yel); font-weight: 700; font-size: 15px; margin-top: 2px; }
+.steps { display: grid; gap: 14px; counter-reset: s; }
+.step { display: grid; grid-template-columns: 56px 1fr; gap: 20px; background: var(--card); border-radius: var(--r); padding: 24px 26px; box-shadow: inset 0 0 0 1px var(--line); align-items: start; } .step::before { counter-increment: s; content: counter(s); width: 56px; height: 56px; border-radius: 18px; background: var(--yel); color: #141414; display: grid; place-items: center; font-size: 24px; font-weight: 700; }
+.step h3 { font-size: 20px; margin-bottom: 4px; } .step p { color: var(--dim); font-size: 16.5px; } .step b { color: var(--ink); } kbd, .k { font-family: inherit; background: rgba(255,255,255,.1); padding: 1px 10px; border-radius: 8px; font-size: .92em; color: var(--ink); white-space: nowrap; }
+.note { margin-top: 18px; padding: 18px 22px; border-radius: 18px; background: rgba(255,210,31,.1); box-shadow: inset 0 0 0 1px rgba(255,210,31,.25); color: #f0e3a8; font-size: 16px; }
+.final { margin: 96px 0 0; text-align: center; border-radius: 36px; padding: 72px 24px; background: linear-gradient(160deg, #262626, #1a1a1a); box-shadow: inset 0 0 0 1px var(--line); position: relative; overflow: hidden; } .final::before { content: ""; position: absolute; inset: auto 20% -60% ; height: 80%; background: radial-gradient(50% 50% at 50% 100%, rgba(255,210,31,.22), transparent 70%); } .final > * { position: relative; }
+.final img { width: 84px; height: 84px; border-radius: 24px; margin-bottom: 20px; box-shadow: 0 20px 40px -16px rgba(0,0,0,.8); } .final h2 { margin-bottom: 10px; } .final p { color: var(--dim); margin-bottom: 28px; font-size: 18px; }
+footer { padding: 48px 0 56px; color: var(--dim); font-size: 14.5px; text-align: center; } footer b { color: var(--ink); }
+@media (max-width: 900px) { .grid { grid-template-columns: 1fr 1fr; } .band { grid-template-columns: 1fr; padding: 34px 24px; } .links a:not(.btn) { display: none; } }
+@media (max-width: 600px) { .grid { grid-template-columns: 1fr; } .hero { padding-top: 56px; } .step { grid-template-columns: 1fr; gap: 12px; } .btn { width: 100%; } section { padding-top: 72px; } .n { padding: 8px 10px; } }
+</style>
+</head>
+<body>
+<header class="nav"><div class="wrap">
+  <a class="brand" href="#top"><img src="icon.png" alt="">نقش</a>
+  <nav class="links"><a href="#features">المزايا</a><a href="#team">العمل مع الفريق</a><a href="#install">التثبيت</a><a class="btn y sm" href="Naqsh-0.5.dmg" download>حمّل التطبيق</a></nav>
+</div></header>
+
+<main id="top">
+<div class="hero"><div class="wrap">
+  <span class="pill">الإصدار 0.5 · لنظام ماك</span>
+  <h1>مساحة فريقك <em>لجمع الإلهام</em> وبناء الأفكار</h1>
+  <p class="lead">نقش لوحة بلا حدود للمصممين: اجمع الصور والألوان والملاحظات في مكان واحد، واربطها بأسهم وخرائط ذهنية، واعمل مع فريقك في اللحظة نفسها. وعملك محفوظ على جهازك.</p>
+  <div class="cta">
+    <a class="btn y" href="Naqsh-0.5.dmg" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>حمّل نقش لماك</a>
+    <a class="btn s" href="#install">كيف أثبّته؟</a>
+  </div>
+  <div class="meta"><span>مجاني</span><span>يعمل على macOS 12 أو أحدث</span><span>معالجات Apple وIntel</span><span>حوالي 1.7 ميغابايت</span></div>
+
+  <div class="stage" aria-hidden="true">
+    <div class="bar"><span><b>لوحة هوية المقهى</b> · محفوظ</span><i></i></div>
+    <div class="pal"><i style="background:#0b2236"></i><i style="background:#1f4e79"></i><i style="background:#2f7fb8"></i><i style="background:#97c3e8"></i><i style="background:#ddeefc"></i></div>
+    <div class="n n1">فكرة الشعار: حرف النون كفنجان قهوة</div>
+    <div class="n n2">أضف ملمس الورق المعاد تدويره</div>
+    <div class="n n3">موعد التسليم: الخميس</div>
+    <div class="img1"></div>
+    <svg class="line" viewBox="0 0 980 580" preserveAspectRatio="none"><path d="M215 190 C 330 130, 380 260, 520 300" fill="none" stroke="#ffd21f" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="1 7"/><path d="M830 190 C 780 300, 720 330, 640 420" fill="none" stroke="rgba(255,255,255,.5)" stroke-width="2.2" stroke-linecap="round"/></svg>
+    <div class="live a">سارة</div>
+    <div class="dock"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  </div>
+</div></div>
+
+<section id="features"><div class="wrap">
+  <div class="head"><div class="eyebrow">المزايا</div><h2>كل ما يحتاجه المصمم في لوحة واحدة</h2><p class="sub">أدوات بسيطة وسريعة تبقى في خدمة فكرتك، لا في طريقك.</p></div>
+  <div class="grid">
+    <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 15l5-5 4 4 3-3 6 6"/></svg></div><h3>لوحة بلا حدود</h3><p>صور وملاحظات ونصوص وأشكال وأسهم وجداول، مع 11 قالبًا جاهزًا وعرض تقديمي وتصدير PNG.</p></div>
+    <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><circle cx="4.5" cy="6" r="2"/><circle cx="19.5" cy="6" r="2"/><circle cx="4.5" cy="18" r="2"/><circle cx="19.5" cy="18" r="2"/><path d="M6 7l4 3m4 0l4-3M6 17l4-3m4 0l4 3"/></svg></div><h3>خرائط ذهنية</h3><p>ابدأ بفكرة وافرّع منها في كل الاتجاهات، واسحب أي فرع إلى مكانه الجديد.</p></div>
+    <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c4.5 5 7 8 7 11a7 7 0 01-14 0c0-3 2.500-6 7-11z"/></svg></div><h3>ألوان ذكية</h3><p>التقط لونًا من أي مكان على الشاشة، واعرف رموزه (HEX وRGB وCMYK) وألوانًا تتناغم معه.</p></div>
+    <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7V5h16v2M12 5v14M9 19h6"/></svg></div><h3>كتابة عربية مرتّبة</h3><p>عريض وتظليل ولون وحجم لجزء من النص، واتجاه عربي أو إنجليزي لكل فقرة. وجداول تضبط أعمدتها وألوانها.</p></div>
+    <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 18c3-6 5 2 8-4s5 2 8-4M4 6h2M10 6h2"/></svg></div><h3>رسم وممحاة حقيقية</h3><p>قلم حر وممحاة تمسح الجزء الذي تمرّ عليه فقط، مع نسخ ولصق ولقطة للوحة من النقر الأيمن.</p></div>
+    <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V6l10-2v12M9 18a3 3 0 11-6 0 3 3 0 016 0zm10-2a3 3 0 11-6 0 3 3 0 016 0z"/></svg></div><h3>تركيز وراحة</h3><p>موسيقى بسيطة بحسب مزاجك، ومؤقت وساعة إيقاف عائمان، ولعبة سباق قصيرة للاستراحة.</p></div>
+  </div>
+</div></section>
+
+<section id="team"><div class="wrap">
+  <div class="band">
+    <div><div class="eyebrow" style="color:#8a6a00">العمل مع الفريق</div><h2>تعملون معًا، وخصوصيتكم أولًا</h2><p>أنشئ فريقًا وأرسل الكود لزملائك، فتظهر لكم اللوحات نفسها على الواي فاي أو عبر الإنترنت من أي مكان.</p></div>
+    <ul class="checks">
+      <li>كل شيء مشفّر بكود الفريق قبل أن يخرج من جهازك، فلا يقرؤه أحد غيركم.</li>
+      <li>لوحاتك الفردية خاصة بك، وأنت من يختار ما تشاركه مع الفريق.</li>
+      <li>عملك محفوظ على جهازك، ويعمل على الواي فاي حتى من غير إنترنت.</li>
+      <li>دردشة بذكر الزملاء، وملاحظات صوتية، وتنافس لطيف في لعبة السباق.</li>
+    </ul>
+  </div>
+</div></section>
+
+<section id="install"><div class="wrap">
+  <div class="head"><div class="eyebrow">التثبيت</div><h2>خمس خطوات قصيرة، مرة واحدة فقط</h2><p class="sub">التطبيق غير موقّع من Apple بعد، لذلك يطلب الماك تأكيدًا عند أول فتح. هذا طبيعي وآمن.</p></div>
+  <div class="steps">
+    <div class="step"><div><h3>حمّل ملف التثبيت وافتحه</h3><p>اضغط «حمّل نقش لماك» ثم انقر نقرًا مزدوجًا على الملف <span class="k">Naqsh-0.5.dmg</span>. ستظهر نافذة فيها أيقونة نقش وفولدر التطبيقات.</p></div></div>
+    <div class="step"><div><h3>اسحب نقش إلى فولدر التطبيقات</h3><p>أفلت أيقونة نقش فوق <span class="k">Applications</span> وانتظر حتى ينتهي النسخ.</p></div></div>
+    <div class="step"><div><h3>افتح نقش أول مرة</h3><p>من فولدر التطبيقات انقر على نقش نقرًا مزدوجًا. ستظهر رسالة تقول إن الماك لم يتحقق من التطبيق، فاضغط <span class="k">Done</span>.</p></div></div>
+    <div class="step"><div><h3>اسمح بفتحه من الإعدادات</h3><p>افتح <b>إعدادات النظام</b> ← <b>الخصوصية والأمان</b> (<span class="k">Privacy &amp; Security</span>)، وانزل إلى قسم الأمان. ستجد سطرًا يذكر نقش، فاضغط <span class="k">Open Anyway</span> واكتب كلمة سر جهازك أو استخدم بصمتك.</p></div></div>
+    <div class="step"><div><h3>أكّد الفتح ووافق على الطلبات</h3><p>اضغط <span class="k">Open Anyway</span> في الرسالة الأخيرة، وبعدها يفتح نقش عاديًا كل مرة. قد يطلب إذن «الشبكة المحلية» ليجد أجهزة فريقك، وإذن «الميكروفون» عند أول ملاحظة صوتية فقط.</p></div></div>
+  </div>
+  <div class="note">تحتاج macOS 12 أو أحدث. التحديثات تُنزَّل حاليًا يدويًا من هذه الصفحة، وتوقيع Apple والتحديث التلقائي في الخطة القادمة.</div>
+</div></section>
+
+<div class="wrap"><div class="final">
+  <img src="icon.png" alt="">
+  <h2>جاهز تبدأ أول لوحة؟</h2>
+  <p>حمّل نقش، وادعُ فريقك، وابدؤوا بجمع الإلهام.</p>
+  <a class="btn y" href="Naqsh-0.5.dmg" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>حمّل نقش 0.5 لماك</a>
+</div></div>
+</main>
+<footer><div class="wrap"><b>نقش</b> · الإصدار 0.5 · لديك ملاحظة أو اقتراح؟ افتح «الدعم الفني» من داخل التطبيق وأرسلها لنا مباشرة.</div></footer>
+</body>
+</html>
